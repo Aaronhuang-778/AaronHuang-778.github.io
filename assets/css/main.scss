@@ -305,12 +305,12 @@ h1:before, .anchor:before {
     letter-spacing: 0;
 }
 
-.talks-list__entry:first-child {
+.talks-list__entry--featured {
     grid-template-columns: minmax(0, 1fr);
     gap: 0.55em;
 }
 
-.talks-list__entry:first-child .talks-list__work {
+.talks-list__entry--featured .talks-list__work {
     padding-bottom: 0.45em;
     border-bottom: 1px solid var(--talk-border);
 }

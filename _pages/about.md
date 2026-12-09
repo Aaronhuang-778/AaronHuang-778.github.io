@@ -85,7 +85,18 @@ My research focuses on **Efficient AI**, **Long-context AI**, and **Embodied AI*
 # 💬 Invited Talks and Report
 
 <ul class="talks-list">
-  <li class="talks-list__entry">
+  <li class="talks-list__entry talks-list__entry--featured">
+    <div class="talks-list__work"><strong>USTC Invited Talk</strong><span>Dec 9, 2026</span></div>
+    <div class="talks-list__details">
+      <div class="talks-list__row"><span class="talks-list__label">Talk</span><div>
+        <p><strong>Efficient Physical Intelligence in the Agentic Era</strong></p>
+        <p>University of Science and Technology of China (USTC), Lab for Data Science</p>
+        <p><span class="talks-list__date">3:00-5:00 PM (UTC+8)</span> Online invited talk</p>
+      </div></div>
+      <div class="talks-list__row"><span class="talks-list__label">Scope</span><div>A synthesis of multiple research works on efficient AI systems, video world models, long-context modeling, and robot learning.</div></div>
+    </div>
+  </li>
+  <li class="talks-list__entry talks-list__entry--featured">
     <div class="talks-list__work"><strong>Long-WAM</strong></div>
     <div class="talks-list__details">
       <div class="talks-list__row"><span class="talks-list__label">Talks</span><div>
