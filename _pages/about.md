@@ -211,6 +211,31 @@ My research focuses on **Efficient AI**, **Long-context AI**, and **Embodied AI*
 
 # 📝 Publications
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Technical Report</div><img src='/images/nanolize.jpg' alt="Nanolize condenses the Detectron2 codebase while preserving its behavior" width="100%" style="object-position: center bottom;"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[**Nanolize Code with Agents**](https://arxiv.org/abs/2612.10354) <a href="https://github.com/NVlabs/nanolize/stargazers"><img src="https://img.shields.io/github/stars/NVlabs/nanolize.svg?style=social&amp;label=Star" alt="GitHub stars for NVlabs/nanolize" height="20"></a>
+
+Yukang Chen, Weian Mao, Yi Ge, Tianhe Ren, **Wei Huang**, Bohan Zhang, Shuai Yang, Zhengqin Li, Shaoteng Liu, Zeming Li, Haotong Lin, Xihui Liu, Xiaojuan Qi, Song Han
+
+- Coding agents rewrite repositories into smaller implementations while preserving the features users select.
+- Rewrites passed all 1,318 behavior checks across 23 open-source repositories.
+- Agents used 36.5% fewer tokens to understand the rewritten Detectron2 codebase.
+
+<div style="display: inline">
+    <a href="https://arxiv.org/abs/2612.10354"> <strong>Paper</strong></a>
+    <a href="https://github.com/NVlabs/nanolize"> <strong>Code</strong></a>
+    <a href="https://nvlabs.github.io/nanolize/"> <strong>Project</strong></a>
+    <a href="https://youtu.be/xcmsp6PqqwI"> <strong>Video</strong></a>
+    <a class="fakelink" onclick="$(this).siblings('.abstract').slideToggle()"><strong>Abstract</strong></a>
+    <div class="abstract" style="overflow: hidden; display: none;">
+        <p>Large codebases cost agents tokens every time they read or modify them. Nanolize separates rewriting from verification: one agent builds a compact implementation from a specification, while another prepares tests against the original code. A verifier checks the rewrite against those fixed tests. Measured in tokens, code size fell by 45.3% on average across nine repositories and by 58.8% across another fourteen spanning seven languages.</p>
+    </div>
+</div>
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Technical Report</div><img src='https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation/assets/backdrop.jpg?v=20261026' alt="Interactive World Simulation with Cosmos for Physical AI" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
