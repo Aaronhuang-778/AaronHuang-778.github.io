@@ -32,7 +32,7 @@ redirect_from:
   </p>
   <p>I am a Research Scientist at NVIDIA Research, working with <a href="https://yukangchen.com/">Dr. Yukang Chen</a> and supervised by <a href="https://scholar.google.com/citations?user=E0iCaa4AAAAJ&amp;hl=zh-CN">Prof. Song Han</a>.</p>
   <p>I received my Ph.D. in Electrical and Computer Engineering from the University of Hong Kong (HKU). My doctoral supervisors were <a href="https://xjqi.github.io/">Prof. Xiaojuan Qi</a> and <a href="https://wise.hku.hk/people/">Prof. Shiming Zhang</a>, with <a href="https://zhongruiwang.github.io/">Prof. Zhongrui Wang</a> as my co-supervisor.</p>
-  <p>In June 2023, I earned my bachelor's degree in Computer Science. My undergraduate advisor was <a href="https://colalab.net/people">Prof. Si Liu</a>.</p>
+  <p>In June 2023, I earned my bachelor's degree in Computer Science. My undergraduate advisor was <a href="https://colalab.net/team/">Prof. Si Liu</a>.</p>
 </div>
 
 <div style="background:#f6fbf7; border-left:4px solid #2f855a; border-radius:6px; padding:0.85em 1em; margin:1.1em 0 1.2em; line-height:1.55;">
