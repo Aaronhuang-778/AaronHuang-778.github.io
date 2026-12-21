@@ -24,9 +24,9 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Wei Huang"
   avatar           : "images/IMG_7703.jpeg"
-  bio              : "PhD student in the University of Hong Kong (HKU), majoring in Efficient AI and Large Vision/Language Models."
+  bio              : "Research Scientist, Efficient AI Group"
   location         : "Hong Kong SAR"
-  employer         : "The University of Hong Kong"
+  employer         : "NVIDIA Research"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=rZVUlPAAAAAJ&hl=zh-CN"
   email            : "aaron.weihuang@gmail.com"

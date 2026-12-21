@@ -17,20 +17,22 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi, this is Wei Huang(黄炜)’s website! 
-
-I am currently a Ph.D in HKU, supervised by [Prof.Xiaojuan Qi](https://xjqi.github.io/), [Prof.Shiming Zhang](https://wise.hku.hk/people/). I am also co-supervised by [Prof.Zhongrui Wang](https://zhongruiwang.github.io/).
-
-I obtained my bachelor's degree in Jun 2023, supervised by [Prof.Si Liu](https://colalab.net/people). 
-
-<div style="display:flex; align-items:center; gap:0.85em; background:#f7fbf3; border:1px solid #dbead1; border-radius:6px; padding:0.75em 0.9em; margin:1em 0; line-height:1.45;">
-  <div style="flex:0 0 auto; background:#ffffff; border:1px solid #e3efd9; border-radius:5px; padding:0.35em 0.5em;">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/NVIDIA_logo.svg" alt="NVIDIA" style="height:22px; width:auto; display:block;">
+<div class="profile-intro">
+  <div class="profile-intro__brand">
+    <span>{{ site.author.employer }}</span>
+    <img src="/images/nvidia-logo.svg" width="120" height="22" alt="NVIDIA">
   </div>
-  <div>
-    <div style="font-weight:700; color:#2f6b1f;">Research Scientist Intern -- Efficient AI Group</div>
-    <div>Working with <a href="https://yukangchen.com/">Dr. Yukang Chen</a> and supervised by <a href="https://scholar.google.com/citations?user=E0iCaa4AAAAJ&hl=zh-CN">Prof. Song Han</a>.</div>
-  </div>
+  <h1 class="profile-intro__name">{{ site.author.name }} <span lang="zh-Hans">黄炜</span></h1>
+  <p class="profile-intro__role">Research Scientist <span>Efficient AI Group</span></p>
+  <p class="profile-intro__links">
+    <a href="mailto:{{ site.author.email }}">Email</a>
+    <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
+    <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+    <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>
+  </p>
+  <p>I am a Research Scientist at NVIDIA Research, working with <a href="https://yukangchen.com/">Dr. Yukang Chen</a> and supervised by <a href="https://scholar.google.com/citations?user=E0iCaa4AAAAJ&amp;hl=zh-CN">Prof. Song Han</a>.</p>
+  <p>I received my Ph.D. in Electrical and Computer Engineering from the University of Hong Kong (HKU). My doctoral supervisors were <a href="https://xjqi.github.io/">Prof. Xiaojuan Qi</a> and <a href="https://wise.hku.hk/people/">Prof. Shiming Zhang</a>, with <a href="https://zhongruiwang.github.io/">Prof. Zhongrui Wang</a> as my co-supervisor.</p>
+  <p>In June 2023, I earned my bachelor's degree in Computer Science from Beihang University, where I was advised by <a href="https://colalab.net/people">Prof. Si Liu</a>.</p>
 </div>
 
 <div style="background:#f6fbf7; border-left:4px solid #2f855a; border-radius:6px; padding:0.85em 1em; margin:1.1em 0 1.2em; line-height:1.55;">
@@ -665,7 +667,7 @@ Songhao Han, **Wei Huang**, Hairong Shi, Le Zhuo, Xiu Su, Shifeng Zhang, Xu Zhou
 
 
 # 📖 Educations
-- *2023.09 - (now)*, Ph.D. Student in Department of Electrical Electronic Engineering, The University of HongKong.
+- Ph.D. in Electrical and Computer Engineering, The University of Hong Kong (enrolled in September 2023).
 - *2019.09 - 2023.06*, B.Eng. in Computer Science, School of Computer Science and Engineering, Beihang University.
   
 
@@ -687,7 +689,7 @@ Songhao Han, **Wei Huang**, Hairong Shi, Le Zhuo, Xiu Su, Shifeng Zhang, Xu Zhou
 
 
 # 💻 Internships & Teaching Services
-- *2026.03 - Now*, Research Scientist Intern, NVIDIA.
+- Research internship, Efficient AI Group, NVIDIA Research (started in March 2026).
 - *2025.06 - 2026.02*, Multimodal Large Language Model Intern, NVIDIA.
 - *2022.09 - 2023.01*, AI algorithm internship on model inference acceleration, [Enflame](https://www.linkedin.com/company/enflame/), China.
 - *2022.08 - 2023.01*, TA for **Frontiers in Artificial Intelligence**, Beihang University.

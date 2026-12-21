@@ -247,6 +247,123 @@ h1:before, .anchor:before {
     }
 }
 
+.profile-intro {
+    padding: 1.35em 1.55em;
+    border: 1px solid #dfe8d7;
+    border-radius: 8px;
+    background: linear-gradient(180deg, #f7fbf1, #fff 75%);
+    box-shadow: 0 5px 18px rgba(32, 58, 16, 0.05);
+    line-height: 1.55;
+}
+
+.profile-intro__brand {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5em;
+    flex-wrap: wrap;
+    margin-bottom: 0.8em;
+}
+
+.profile-intro__brand span {
+    padding: 0.24em 0.7em;
+    border-radius: 4px;
+    background: #76b900;
+    color: #122300;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.profile-intro__brand img {
+    width: 7.5rem;
+    height: auto;
+}
+
+.profile-intro .profile-intro__name {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    color: #161a14;
+    font-size: 2rem;
+    line-height: 1.15;
+}
+
+.profile-intro__name::before {
+    display: none;
+}
+
+.profile-intro__name span {
+    color: #41483e;
+    font-size: 0.85em;
+    font-weight: 500;
+}
+
+.profile-intro .profile-intro__role {
+    margin: 0.3em 0 0;
+    color: #41483e;
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+.profile-intro__role span {
+    display: inline-block;
+    border-left: 1px solid #a4ac9e;
+    padding-left: 0.65em;
+    margin-left: 0.4em;
+    line-height: 1.1;
+}
+
+.profile-intro .profile-intro__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25em 1.1em;
+    margin: 0.65em 0 1em;
+    font-size: 0.92rem;
+    font-weight: 600;
+}
+
+.profile-intro a {
+    white-space: nowrap;
+    text-underline-offset: 0.16em;
+}
+
+.profile-intro p:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 480px) {
+    .profile-intro {
+        padding: 1em;
+    }
+
+    .profile-intro .profile-intro__name {
+        font-size: 1.7rem;
+    }
+
+    .profile-intro__brand img {
+        width: 6rem;
+    }
+
+    .profile-intro .profile-intro__links {
+        column-gap: 0.8em;
+    }
+}
+
+@media (max-width: 370px) {
+    .profile-intro .profile-intro__links {
+        font-size: 0.85rem;
+        column-gap: 0.6em;
+    }
+
+    .profile-intro__role span {
+        display: block;
+        margin: 0;
+        padding: 0;
+        border: 0;
+        line-height: inherit;
+    }
+}
+
 .impact-card {
     margin: 0.9em 0 1.2em;
     padding: 0.95em 1em;
