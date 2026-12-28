@@ -198,7 +198,7 @@ My research focuses on **Efficient AI**, **Long-context AI**, and **Embodied AI*
   
 # 🔥 News
 - *2026.12*: &nbsp;🎉🎉 Five papers have been accepted at **ICLR'27**!
-- *2026.11*: &nbsp;🎉🎉 *ReEdit* has been accepted for an **oral presentation** at **AAAI'27**!
+- *2026.11*: &nbsp;🎉🎉 *ReEdit* has been accepted at **AAAI'27**, <span style="color:red">**Oral Paper**</span>!
 - *2026.08*: &nbsp;🎉🎉 One paper (*Reinforcing Dual-Path Reasoning in Spatial Vision Language Models*) is accepted by **EMNLP'26**!
 - *2026.06*: &nbsp;🎉🎉 One paper (*Anchor Forcing*) is accepted by **ECCV'26**!
 - *2026.05*: &nbsp;🎉🎉  Two papers are accepted by **ICML'26**! One for efficent long context compression (*Tri-Attention*) and one for diffusion quantization (*Absorbing Quantization Error*).
