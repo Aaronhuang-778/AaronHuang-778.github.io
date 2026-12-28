@@ -38,8 +38,9 @@ redirect_from:
 <div style="background:#f6fbf7; border-left:4px solid #2f855a; border-radius:6px; padding:0.85em 1em; margin:1.1em 0 1.2em; line-height:1.55;">
   <div><strong>Core author:</strong> <span style="color:#d73027"><strong>Long-WAM</strong></span>, <span style="color:#d73027"><strong>Nanolize</strong></span>, <span style="color:#d73027"><strong>Long-RL</strong></span>, <span style="color:#d73027"><strong>LongLive 1.0</strong></span>, <span style="color:#d73027"><strong>LongLive 2.0</strong></span>, <span style="color:#d73027"><strong>Tri-Attention</strong></span>, <span style="color:#d73027"><strong>QeRL</strong></span>, <span style="color:#d73027"><strong>MC#</strong></span>, <span style="color:#d73027"><strong>SliM-LLM</strong></span>, and <span style="color:#d73027"><strong>BiLLM</strong></span>.</div>
   <div style="margin-top:0.35em;"><strong>Industry-scale core contributor:</strong> <a href="https://github.com/NVIDIA-NeMo/Nemotron"><span style="color:#d73027"><strong>Nemotron 3 Nano Omni</strong></span></a>, <a href="https://www.nvidia.com/en-us/ai/cosmos/"><span style="color:#d73027"><strong>Cosmos Simulation</strong></span></a>, and <a href="https://github.com/jd-opensource/JoyAI-Video-Edit"><span style="color:#d73027"><strong>JD JoyAI-Video-Edit</strong></span></a>.</div>
-  <div style="margin-top:0.35em;"><i class="fab fa-fw fa-github" aria-hidden="true"></i> Main/core open-source contributions with <strong>20K+ GitHub stars</strong> in total.</div>
+  <div style="margin-top:0.35em;"><i class="fab fa-fw fa-github" aria-hidden="true"></i> Main/core open-source contributions with <strong><span id="github-star-total" title="28,668 GitHub stars">28.7K</span> GitHub stars</strong> in total.</div>
 </div>
+<script defer src="{{ '/assets/js/github-stars.js' | relative_url }}"></script>
 
 <div class="impact-card">
   <div class="impact-card__text">Our efficient AI work has been integrated into <a href="https://isaac-sim.github.io/IsaacLab/">NVIDIA Isaac Lab</a>, <a href="https://github.com/NVIDIA/TensorRT-LLM">TensorRT-LLM</a>, and <a href="https://sgl-project.github.io/diffusion/index.html">SGLang Diffusion</a>.</div>
@@ -196,6 +197,8 @@ My research focuses on **Efficient AI**, **Long-context AI**, and **Embodied AI*
 </ul>
   
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Five papers have been accepted at **ICLR'27**!
+- *2026.11*: &nbsp;🎉🎉 *ReEdit* has been accepted for an **oral presentation** at **AAAI'27**!
 - *2026.08*: &nbsp;🎉🎉 One paper (*Reinforcing Dual-Path Reasoning in Spatial Vision Language Models*) is accepted by **EMNLP'26**!
 - *2026.06*: &nbsp;🎉🎉 One paper (*Anchor Forcing*) is accepted by **ECCV'26**!
 - *2026.05*: &nbsp;🎉🎉  Two papers are accepted by **ICML'26**! One for efficent long context compression (*Tri-Attention*) and one for diffusion quantization (*Absorbing Quantization Error*).
@@ -266,7 +269,7 @@ Yukang Chen, Weian Mao, Yi Ge, Tianhe Ren, **Wei Huang**, Bohan Zhang, Shuai Yan
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='https://img.youtube.com/vi/sQGoMf6au1Y/maxresdefault.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[**Long-WAM: Scaling the Context of World-Action Models**](https://arxiv.org/abs/2610.10528) <a href="https://github.com/NVlabs/LongLive/stargazers"><img src="https://img.shields.io/badge/Star-2.7K%2B-181717?style=social&logo=github" alt="GitHub stars for NVlabs/LongLive" height="20"></a>
+[**Long-WAM: Scaling the Context of World-Action Models**](https://arxiv.org/abs/2610.10528) <a href="https://github.com/NVlabs/LongLive/stargazers"><img src="https://img.shields.io/github/stars/NVlabs/LongLive.svg?style=social&amp;label=Star" alt="GitHub stars for NVlabs/LongLive" height="20"></a>
 
 **Wei Huang\***, Bohan Zhang\*, Chenzhi Liu, Isabella Liu, Shuai Yang, Weian Mao, Luozhou Wang, Yicheng Xiao, Weifeng Lin, Qixin Hu, Bryan Chu, Sifei Liu, Jim (Linxi) Fan, Xiaojuan Qi, Song Han, Yukang Chen
 
@@ -316,7 +319,7 @@ Yicheng Xiao, Wenxun Dai, Xinran Qin, Lin Song, Maoquan Zhang, Hang Xu, Yukang C
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='https://raw.githubusercontent.com/NVlabs/LongLive/main/LongLive2.0/assets/longlive2/teaser.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[**LongLive-2.0: An NVFP4 Parallel Infrastructure for Long Video Generation**](https://arxiv.org/abs/2605.18739) <a href="https://github.com/NVlabs/LongLive/stargazers"><img src="https://img.shields.io/badge/Star-2.7K%2B-181717?style=social&logo=github" alt="GitHub stars for NVlabs/LongLive" height="20"></a>
+[**LongLive-2.0: An NVFP4 Parallel Infrastructure for Long Video Generation**](https://arxiv.org/abs/2605.18739) <a href="https://github.com/NVlabs/LongLive/stargazers"><img src="https://img.shields.io/github/stars/NVlabs/LongLive.svg?style=social&amp;label=Star" alt="GitHub stars for NVlabs/LongLive" height="20"></a>
 
 Yukang Chen\*, Luozhou Wang\*, **Wei Huang\***, Shuai Yang\*, Bohan Zhang, Yicheng Xiao, Ruihang Chu, Weian Mao, Qixin Hu, Shaoteng Liu, Yuyang Zhao, Huizi Mao, Ying-Cong Chen, Enze Xie, Xiaojuan Qi, Song Han
 
@@ -434,7 +437,7 @@ Weian Mao\*, Xi Lin\*, **Wei Huang\***, Yuxin Xie, Tianfu Fu, Bohan Zhuang, Song
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='https://raw.githubusercontent.com/NVlabs/LongLive/main/LongLive2.0/assets/longlive2/LongLive1_teaser.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[**LongLive: Real-time Interactive Long Video Generation**](https://arxiv.org/abs/2509.22622) <a href="https://github.com/NVlabs/LongLive/stargazers"><img src="https://img.shields.io/badge/Star-2.7K%2B-181717?style=social&logo=github" alt="GitHub stars for NVlabs/LongLive" height="20"></a>
+[**LongLive: Real-time Interactive Long Video Generation**](https://arxiv.org/abs/2509.22622) <a href="https://github.com/NVlabs/LongLive/stargazers"><img src="https://img.shields.io/github/stars/NVlabs/LongLive.svg?style=social&amp;label=Star" alt="GitHub stars for NVlabs/LongLive" height="20"></a>
 
 Shuai Yang, **Wei Huang**, Ruihang Chu, Yicheng Xiao, Yuyang Zhao, Xianbang Wang, Muyang Li, Enze Xie, Yingcong Chen, Yao Lu, Song Han, Yukang Chen
 
